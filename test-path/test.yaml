@@ -1,0 +1,10 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+namespace: landmark
+images:
+  - name: test-repo/finger-ppg-web
+    newTag: 0.0.18
